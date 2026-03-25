@@ -1,0 +1,91 @@
+.fondo {
+  background-image: url("./../Imagenes/fondo.jfif");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+.component {
+  color: rgb(0, 0, 0);
+  background-color: blue;
+  background-size: contain;
+  border: var(--bs-black-200);
+  border-radius: 0.25rem;
+  width: fit-content;
+  padding-right: 50px;
+  position: fixed;
+  z-index: 9999;
+}
+.titulo {
+  color: rgb(255, 255, 255);
+  text-shadow:
+    0 0 10px rgb(4, 0, 255),
+    0 0 30px rgb(0, 0, 0);
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  width: fit-content;
+  padding: 80px 150px;
+}
+/*Cuando pones doble el text shadow se ve mas fuerte en la página*/
+.component a {
+  color: #ffffff;
+  font-size: large;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.5s;
+}
+.tarjetitas {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+}
+/*El space-between es para separar los cards*/
+.card-img-top {
+  background-image: url("./../Imagenes/milagro-fondo.webp");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+.card-body {
+  background: linear-gradient(180deg, rgb(140, 0, 255), rgb(0, 195, 255));
+  padding: 20px;
+}
+/*El linear-gradient es un degradado de fondo para que cambie de color
+*/
+.card-title {
+  color: rgb(255, 255, 255) !important;
+  font-size: x-large;
+  text-decoration: none;
+  font-weight: bold;
+}
+/*El !important es para que el css cambie el color del titulo sin importar lo q tenga lo demás
+*/
+.card-body p {
+  color: rgb(255, 255, 255);
+  font-size: large;
+  text-decoration: none;
+  font-weight: bold;
+}
+.card-body ul {
+  color: rgb(255, 255, 255);
+  font-size: medium;
+  text-decoration: none;
+  font-weight: bold;
+}
+.referencias {
+  color: rgb(255, 255, 255);
+  background: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0.993),
+    rgba(99, 161, 255, 0.993)
+  );
+  background-size: contain;
+  border: var(--bs-black-200);
+  width: fit-content;
+  border-radius: 0.25rem;
+  margin: auto;
+}
+section {
+  padding: 20px;
+}
